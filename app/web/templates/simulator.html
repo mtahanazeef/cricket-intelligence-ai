@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Tournament Simulator{% endblock %}
+{% block content %}
+<h1 class="page-title h2">Tournament Simulator</h1><p class="page-sub">Monte Carlo simulation: completed fixtures keep their real results; remaining ones are sampled from model probabilities.</p>
+<div class="ci-card mb-3"><div class="row g-2 align-items-end"><div class="col-md-5"><label class="form-label" for="sim_t">Tournament</label><select id="sim_t" class="form-select"></select></div><div class="col-md-4"><label class="form-label" for="sim_n">Simulations</label><select id="sim_n" class="form-select"><option>2000</option><option selected>10000</option><option>20000</option></select></div><div class="col-md-3"><button class="btn btn-ci w-100" id="sim_go">Run simulation</button></div></div></div>
+<div id="sim-out"></div>
+{% endblock %}

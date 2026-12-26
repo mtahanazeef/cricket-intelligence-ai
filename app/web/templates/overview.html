@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block title %}Overview{% endblock %}
+{% block content %}
+<section class="hero mb-4">
+  <svg class="art" viewBox="0 0 340 260" aria-hidden="true"><g fill="none" stroke="#19d3ff" stroke-width="3" stroke-linecap="round"><path d="M200 230V90M230 230V90M260 230V90" opacity=".9"/><path d="M196 86h72" /><circle cx="110" cy="150" r="46" stroke="#2f8bff" stroke-width="5"/><path d="M72 128c26 18 52 18 76 0M72 172c26-18 52-18 76 0" stroke="#2f8bff" stroke-width="3"/><path d="M20 70c40-50 120-60 170-20" stroke-dasharray="3 9" opacity=".6"/></g></svg>
+  <h1 class="display-5">Cricket Intelligence <span>AI</span></h1>
+  <p class="lead page-sub mb-3" style="max-width:640px">AI-Powered Cricket Predictions, Live Analytics &amp; Tournament Intelligence. No account needed.</p>
+  <div class="d-flex flex-wrap gap-2"><a class="btn btn-ci" href="/predictor">Predict a match</a><a class="btn btn-ghost" href="/live">Live matches</a><a class="btn btn-ghost" href="/simulator">Simulate a tournament</a></div>
+</section>
+<div class="row g-3 mb-4" id="kpis">
+  <div class="col-6 col-lg-3"><div class="ci-card kpi"><div class="l">Matches analysed</div><div class="v" id="k-matches">—</div></div></div>
+  <div class="col-6 col-lg-3"><div class="ci-card kpi"><div class="l">Active model</div><div class="v" id="k-model" style="font-size:1.25rem">—</div></div></div>
+  <div class="col-6 col-lg-3"><div class="ci-card kpi"><div class="l">Test accuracy (held-out)</div><div class="v" id="k-acc">—</div></div></div>
+  <div class="col-6 col-lg-3"><div class="ci-card kpi"><div class="l">Predictions made</div><div class="v" id="k-preds">—</div></div></div>
+</div>
+<div class="row g-3">
+  <div class="col-lg-7"><div class="ci-card"><h2>Top teams by rating (Elo)</h2><div class="chart-box"><canvas id="c-elo" aria-label="Bar chart of team Elo ratings" role="img"></canvas></div><div id="elo-state"></div></div></div>
+  <div class="col-lg-5"><div class="ci-card"><h2>Live now</h2><div id="live-preview"></div><a class="btn btn-ghost btn-sm mt-3" href="/live">All live matches</a></div></div>
+</div>
+{% endblock %}

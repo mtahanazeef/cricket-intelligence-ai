@@ -1,0 +1,170 @@
+{
+  "id": "example-league",
+  "name": "EXAMPLE league (placeholder teams, not a real tournament)",
+  "is_example": true,
+  "source": "Placeholder so the simulator can be tried. Replace with a real tournament JSON (see docs).",
+  "points": {
+    "win": 2,
+    "tie": 1,
+    "no_result": 1
+  },
+  "groups": {
+    "A": [
+      "Example Team 1",
+      "Example Team 2",
+      "Example Team 3",
+      "Example Team 4",
+      "Example Team 5",
+      "Example Team 6"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "m1",
+      "group": "A",
+      "team_a": "Example Team 1",
+      "team_b": "Example Team 2",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m2",
+      "group": "A",
+      "team_a": "Example Team 1",
+      "team_b": "Example Team 3",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m3",
+      "group": "A",
+      "team_a": "Example Team 1",
+      "team_b": "Example Team 4",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m4",
+      "group": "A",
+      "team_a": "Example Team 1",
+      "team_b": "Example Team 5",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m5",
+      "group": "A",
+      "team_a": "Example Team 1",
+      "team_b": "Example Team 6",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m6",
+      "group": "A",
+      "team_a": "Example Team 2",
+      "team_b": "Example Team 3",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m7",
+      "group": "A",
+      "team_a": "Example Team 2",
+      "team_b": "Example Team 4",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m8",
+      "group": "A",
+      "team_a": "Example Team 2",
+      "team_b": "Example Team 5",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m9",
+      "group": "A",
+      "team_a": "Example Team 2",
+      "team_b": "Example Team 6",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m10",
+      "group": "A",
+      "team_a": "Example Team 3",
+      "team_b": "Example Team 4",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m11",
+      "group": "A",
+      "team_a": "Example Team 3",
+      "team_b": "Example Team 5",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m12",
+      "group": "A",
+      "team_a": "Example Team 3",
+      "team_b": "Example Team 6",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m13",
+      "group": "A",
+      "team_a": "Example Team 4",
+      "team_b": "Example Team 5",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m14",
+      "group": "A",
+      "team_a": "Example Team 4",
+      "team_b": "Example Team 6",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    },
+    {
+      "id": "m15",
+      "group": "A",
+      "team_a": "Example Team 5",
+      "team_b": "Example Team 6",
+      "date": null,
+      "status": "scheduled",
+      "winner": null
+    }
+  ],
+  "knockout": {
+    "semifinals": [
+      [
+        "A1",
+        "A4"
+      ],
+      [
+        "A2",
+        "A3"
+      ]
+    ]
+  }
+}
