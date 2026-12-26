@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}Admin{% endblock %}
+{% block content %}
+<h1 class="page-title h2">Administrator</h1>
+<div class="ci-card mb-3" id="login"><form id="lf" class="row g-2 align-items-end"><div class="col-md-8"><label class="form-label" for="tok">Admin secret</label><input id="tok" type="password" class="form-control" autocomplete="off" required></div><div class="col-md-4"><button class="btn btn-ci w-100">Sign in</button></div></form><div class="small text-secondary mt-2">The secret is kept only in this tab (sessionStorage) and sent as a Bearer token over HTTPS.</div><div id="login-msg" class="mt-2"></div></div>
+<div id="panel" hidden>
+  <div class="d-flex justify-content-end mb-2"><button class="btn btn-ghost btn-sm" id="logout">Sign out</button></div>
+  <div class="row g-3 mb-3"><div class="col-lg-6"><div class="ci-card"><h2>System</h2><div id="sys"></div></div></div><div class="col-lg-6"><div class="ci-card"><h2>Jobs</h2><div class="d-flex flex-wrap gap-2" id="jobs"></div><div class="small text-secondary mt-2">Jobs run in a separate process. Training can take minutes and needs enough memory on the host.</div><div id="job-msg" class="mt-2"></div><hr><h3>Maintenance</h3><div class="d-flex flex-wrap gap-2" id="maint"></div></div></div></div>
+  <div class="ci-card mb-3"><h2>Model versions</h2><div id="models"></div></div>
+  <div class="row g-3"><div class="col-lg-7"><div class="ci-card"><h2>Recent jobs / sync logs</h2><div id="logs"></div></div></div><div class="col-lg-5"><div class="ci-card"><h2>API configuration</h2><div id="cfg"></div></div></div></div>
+</div>
+{% endblock %}

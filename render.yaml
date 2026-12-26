@@ -1,0 +1,44 @@
+# Render Blueprint. Verify field names against Render's current docs before first deploy.
+services:
+  - type: web
+    name: cricket-intelligence-ai
+    runtime: python
+    plan: free                      # free web services sleep when idle and have small RAM; see docs/deployment.md
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: bash scripts/start.sh
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ENVIRONMENT
+        value: production
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: DATABASE_URL           # paste your Neon connection string in the Render dashboard
+        sync: false
+      - key: ADMIN_SECRET           # 24+ random characters
+        sync: false
+      - key: CRICKET_API_KEY        # your provider key; leave empty to run without live data
+        sync: false
+      - key: ALLOWED_HOSTS          # your domain(s) + the onrender hostname
+        sync: false
+      - key: CORS_ORIGINS
+        value: ""
+      - key: CRICKET_PROVIDER
+        value: cricapi
+      - key: CRICKET_API_BASE_URL
+        value: https://api.cricapi.com/v1
+
+  # OPTIONAL, PAID: always-on worker for live sync + daily pipeline.
+  # Free alternative: GitHub Actions cron (.github/workflows/sync.yml).
+  # - type: worker
+  #   name: cricket-worker
+  #   runtime: python
+  #   plan: starter
+  #   buildCommand: pip install -r requirements.txt
+  #   startCommand: python -m app.worker
+  #   envVars:
+  #     - {key: ENVIRONMENT, value: production}
+  #     - {key: DATABASE_URL, sync: false}
+  #     - {key: CRICKET_API_KEY, sync: false}

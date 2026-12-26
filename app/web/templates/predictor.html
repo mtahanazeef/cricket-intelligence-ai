@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}Match Predictor{% endblock %}
+{% block content %}
+<h1 class="page-title h2">Match Predictor</h1><p class="page-sub">Pick two ODI teams. The model returns a calibrated win probability and explains what drove it.</p>
+<div class="row g-3">
+  <div class="col-lg-4"><form class="ci-card" id="pf" novalidate>
+    <div class="mb-3"><label class="form-label" for="team_a">Team A</label><select class="form-select" id="team_a" required></select></div>
+    <div class="mb-3"><label class="form-label" for="team_b">Team B</label><select class="form-select" id="team_b" required></select></div>
+    <div class="mb-3"><label class="form-label" for="venue">Venue <span class="text-secondary">(optional)</span></label><input class="form-control" id="venue" maxlength="200" placeholder="e.g. Wankhede Stadium, Mumbai"></div>
+    <div class="row g-2 mb-3"><div class="col-7"><label class="form-label" for="toss_winner">Toss won by</label><select class="form-select" id="toss_winner"><option value="">Unknown</option></select></div>
+      <div class="col-5"><label class="form-label" for="toss_decision">Chose to</label><select class="form-select" id="toss_decision"><option value="">—</option><option value="bat">Bat</option><option value="field">Field</option></select></div></div>
+    <div class="mb-3"><label class="form-label" for="match_date">Match date <span class="text-secondary">(optional)</span></label><input type="date" class="form-control" id="match_date"></div>
+    <button class="btn btn-ci w-100" type="submit" id="go">Generate prediction</button>
+    <div class="small text-secondary mt-2">Each prediction is stored in the public <a href="/history">prediction history</a>.</div>
+  </form></div>
+  <div class="col-lg-8"><div id="result"><div class="ci-card"><div class="state">Choose two teams to see a prediction.</div></div></div></div>
+</div>
+{% endblock %}

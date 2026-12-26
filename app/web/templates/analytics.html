@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Model Analytics{% endblock %}
+{% block content %}
+<h1 class="page-title h2">Model Analytics</h1><p class="page-sub">How the models were built, how they scored on unseen future matches, and how they behave in production.</p>
+<div id="an-top"></div>
+<div class="row g-3 mb-3"><div class="col-lg-7"><div class="ci-card"><h2>Model comparison (held-out test set)</h2><div class="chart-box"><canvas id="c-cmp" role="img" aria-label="Log loss by model"></canvas></div><div class="small text-secondary mt-2">Lower log loss is better. Baselines: coin-flip and Elo-only.</div></div></div>
+<div class="col-lg-5"><div class="ci-card"><h2>Global feature importance (SHAP)</h2><div class="chart-box"><canvas id="c-imp" role="img" aria-label="Global feature importance"></canvas></div><div class="small text-secondary mt-2" id="imp-method"></div></div></div></div>
+<div class="row g-3 mb-3"><div class="col-lg-6"><div class="ci-card"><h2>Production monitoring</h2><div id="mon"></div></div></div><div class="col-lg-6"><div class="ci-card"><h2>Feature drift (PSI)</h2><div id="drift"></div></div></div></div>
+<div class="ci-card"><h2>Model versions</h2><div id="versions"></div></div>
+{% endblock %}

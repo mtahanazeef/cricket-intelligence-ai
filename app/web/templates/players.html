@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Players{% endblock %}
+{% block content %}
+<h1 class="page-title h2">Players</h1><p class="page-sub">Career totals from ball-by-ball data. Forecasts appear only where a model beat a simple-average baseline in testing; nothing is invented.</p>
+<form class="ci-card mb-3" id="psearch"><div class="row g-2"><div class="col-md-9"><label class="form-label" for="pq">Search player</label><input id="pq" class="form-control" minlength="2" maxlength="60" placeholder="e.g. Kohli" autocomplete="off"></div><div class="col-md-3 d-flex align-items-end"><button class="btn btn-ci w-100">Search</button></div></div></form>
+<div class="row g-3"><div class="col-lg-4"><div class="ci-card"><h2>Results</h2><div id="presults"><div class="state">Type at least 2 letters.</div></div></div></div><div class="col-lg-8"><div id="pdetail"></div></div></div>
+{% endblock %}
